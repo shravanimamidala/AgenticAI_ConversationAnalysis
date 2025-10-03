@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sample Crew
 
 Welcome to the Sample Crew project, powered by [crewAI](https://crewai.com). This template is designed to help you set up a multi-agent AI system with ease, leveraging the powerful and flexible framework provided by crewAI. Our goal is to enable your agents to collaborate effectively on complex tasks, maximizing their collective intelligence and capabilities.
@@ -52,3 +53,7 @@ For support, questions, or feedback regarding the Sample Crew or crewAI.
 - [Chat with our docs](https://chatg.pt/DWjSBZn)
 
 Let's create wonders together with the power and simplicity of crewAI.
+=======
+# AgenticAI_ConversationAnalysis
+Agentic AI for Conversational Analysis. Build CrewAI Agents for handling the tasks
+>>>>>>> 7198da4bfe892bf05a89fefe9045e666cdedff33
