@@ -8,7 +8,7 @@ import whisper
 print("MAIN.PY Python Executable:", sys.executable)
 
 # Environment setup
-os.environ["HUGGINGFACE_API_KEY"] = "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"
+os.environ["HUGGINGFACE_API_KEY"] = "Enter Valid API KEY"
 os.environ["CREWAI_LLM_MODEL"] = "HuggingFaceH4/zephyr-7b-beta"
 os.environ.pop("OPENAI_API_KEY", None)
 
