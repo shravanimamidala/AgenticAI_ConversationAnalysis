@@ -1,0 +1,12 @@
+tasks:
+  - description: "Download all MP3 recordings using src from JSON"
+    agent: DownloaderAgent
+    expected_output: "input/*.mp3 files saved"
+
+  - description: "Transcribe downloaded MP3s and save to transcripts folder"
+    agent: TranscriberAgent
+    expected_output: "transcripts/*.txt files with full call text"
+
+  - description: "Summarize call transcripts and generate JSON metadata"
+    agent: SummarizerAgent
+    expected_output: "metadata.json with summary and transcript included"

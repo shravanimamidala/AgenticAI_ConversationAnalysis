@@ -1,0 +1,23 @@
+tools:
+  - name: DownloadTool
+    description: "Downloads audio file from provided URL"
+    class_path: tools.download_tool.DownloadTool
+    arguments:
+      - name: src
+        type: str
+      - name: filename
+        type: str
+
+  - name: TranscribeTool
+    description: "Uses Whisper to convert MP3 file to text"
+    class_path: tools.transcribe_tool.TranscribeTool
+    arguments:
+      - name: filepath
+        type: str
+
+  - name: SummarizeTool
+    description: "Generates text summary using HuggingFace"
+    class_path: tools.summarize_tool.SummarizeTool
+    arguments:
+      - name: transcript
+        type: str

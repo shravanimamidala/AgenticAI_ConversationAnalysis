@@ -1,0 +1,18 @@
+agents:
+  - name: DownloaderAgent
+    role: "Downloads MP3 recordings"
+    goal: "Save audio from src URLs"
+    backstory: "Specializes in reliable media fetching."
+    tools: [DownloadTool]
+
+  - name: TranscriberAgent
+    role: "Transcribes audio files"
+    goal: "Generate clean call transcripts"
+    backstory: "Expert in Whisper transcription."
+    tools: [TranscribeTool]
+
+  - name: SummarizerAgent
+    role: "Summarizes transcripts"
+    goal: "Generate concise summaries"
+    backstory: "Trained in HuggingFace models."
+    tools: [SummarizeTool]
