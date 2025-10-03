@@ -10,7 +10,7 @@ class HuggingFaceTextGenerationTool(AIMindTool):
 
     def _run(self, text_input: str):
         # Initialize the Hugging Face pipeline with your API key
-        model = pipeline("text-generation", model="huggingface/HuggingFaceH4/zephyr-7b-beta", use_auth_token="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")
+        model = pipeline("text-generation", model="huggingface/HuggingFaceH4/zephyr-7b-beta", use_auth_token="Enter Valid API Key")
         result = model(text_input)
         return result
 
